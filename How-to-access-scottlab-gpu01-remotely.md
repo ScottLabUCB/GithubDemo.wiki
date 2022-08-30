@@ -1,4 +1,3 @@
-# How to access scottlab workstations remotely:
 If you're not using LBNL-employee wifi, sign into the LBL virtual private network (VPN) (see [here](https://commons.lbl.gov/display/itdivision/Virtual+Private+Networks+at+LBL) for information on how to do that). 
 
 # Ping the computer to make sure it's on
