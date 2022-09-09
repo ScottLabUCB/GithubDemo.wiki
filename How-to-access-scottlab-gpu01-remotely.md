@@ -52,8 +52,6 @@ Press `Ctrl + d` to end ssh session.
       >  (Note: If you typed vncserver :3  in step 2 then use 5903 instead of 5901 in the step above.
     - Press connect
     - When a new box pops up asking for your password enter the password associated with the account you used to start the vncserver.
-        
-       > (Ex. If I used _scottlab-demo_ to start vncserver: **1** and account _hannah_ to start vncserver: **3**. Then I would use _"demo-scottlab"_ as the password for `scottlab-gpu01.dhcp.lbl.gov:590**1**` and _<hannah's password>_ for `scottlab-gpu01.dhcp.lbl.gov:590**3**`)
 
 
 ## Extras
