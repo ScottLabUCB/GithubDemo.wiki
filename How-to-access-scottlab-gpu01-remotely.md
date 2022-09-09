@@ -29,15 +29,11 @@ If the remote computer is off or the server is not running, pinging it should re
 
 # SSH into scottlab-gpu01
 
-If you haven't been given an account yet on this workstation you can use the following username and password to become familiar with signing in:
-user: scottlab-demo
-pw: demo-scottlab
-
 Type the following command into a Powershell or Command shell:
 
 `ssh scottlab-demo@scottlab-gpu01.dhcp.lbl.gov`
 
-When prompted type in the password (in this case "demo-scottlab") and press `Enter`
+When prompted type in the password and press `Enter`
 You should be logged into the computer remotely. Any commands you type in the terminal will be processed on scottlab-gpu01.
 Press `Ctrl + d` to end ssh session.
 
